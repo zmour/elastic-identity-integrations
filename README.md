@@ -45,6 +45,14 @@ Intégrations retenues pour cette famille dans le [lot 3 (décision Go / No-Go)]
 | `entrust_idaas` | Entrust Identity as a Service | APPROVE (réserve) | Sentinel |
 | `nordpass` | NordPass Business | APPROVE (réserve) | Sentinel (NordPass) |
 
+Lot 4 ([décision Go / No-Go détaillée](docs/lot4-go-no-go.md)) :
+
+| Package | Produit | Décision | Preuve de demande |
+|---|---|---|---|
+| `openldap` | OpenLDAP | APPROVE | Datadog openldap ; Google SecOps : parser OpenLDAP |
+| `cayosoft_guardian` | Cayosoft Guardian | APPROVE | Sentinel : Cayosoft Guardian ; Google SecOps CAYOSOFT_AUDIT_LOGS / GUARDIAN_ALERTS |
+| `hashicorp_boundary` | HashiCorp Boundary | APPROVE | Datadog boundary |
+
 ## Autres familles
 
 - [elastic-threat-intel-integrations](https://github.com/zmour/elastic-threat-intel-integrations) : la threat intelligence, la déception et la surface d'attaque
